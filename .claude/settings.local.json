@@ -10,7 +10,11 @@
       "Bash(git config *)",
       "Bash(git remote *)",
       "Bash(git branch *)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(\"/Applications/IntelliJ IDEA.app/Contents/plugins/maven/lib/maven3/bin/mvn\" -f /Users/marialuciavelascoacosta/IdeaProjects/Reto-1-BE/pom.xml test)",
+      "Bash(python3 *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
     ]
   }
 }
